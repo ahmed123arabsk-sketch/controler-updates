@@ -1,9 +1,17 @@
 {
-  "build": 199,
+  "build": 200,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-199-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-199-receiver_app/receiver_app.apk.sha256",
+  "apk": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-200-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-200-receiver_app/receiver_app.apk.sha256",
   "patches": [
+    {
+      "from": 199,
+      "to": 200,
+      "url": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-200-receiver_app/patch-199-to-200.bin",
+      "sha256": "8ae63f0026d9458f1fd2f7a4f1455464be826be785c49879422132d7526c5300",
+      "size": 3985739,
+      "fromSha256": "057bf683ebcd3e40c5fbc3c03a827930239a27a76833092a50a716faf14a53a5"
+    },
     {
       "from": 198,
       "to": 199,
