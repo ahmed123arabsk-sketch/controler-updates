@@ -1,9 +1,17 @@
 {
-  "build": 214,
+  "build": 215,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-214-controller_app/app-release.apk",
-  "sha256": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-214-controller_app/controller_app.apk.sha256",
+  "apk": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-215-controller_app/app-release.apk",
+  "sha256": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-215-controller_app/controller_app.apk.sha256",
   "patches": [
+    {
+      "from": 214,
+      "to": 215,
+      "url": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-215-controller_app/patch-214-to-215.bin",
+      "sha256": "a602cdc5c3e6b519dfd6571f55cf8306425889c71b7253d6cdd9ad59495e718b",
+      "size": 342097,
+      "fromSha256": "c47fa94f2d8d9f8a748caeda3c1a5a3a82a909225ee664010150fd0ef75c0945"
+    },
     {
       "from": 213,
       "to": 214,
@@ -75,14 +83,6 @@
       "sha256": "69f85bafc4b5ad1ca3882fdd94d368e3ee38489f674766f2adf6e98c29614efe",
       "size": 273614,
       "fromSha256": "3f1ac895a7c3966c84536c63e924cddc7ac869eb760c9ceafdec42ae0493281e"
-    },
-    {
-      "from": 204,
-      "to": 205,
-      "url": "https://github.com/ahmed123arabsk-sketch/controler-updates/releases/download/build-205-controller_app/patch-204-to-205.bin",
-      "sha256": "5670c704c0acb998803cb18f01135a8b3ddf99aa6b9983b253906971906c1ab9",
-      "size": 1072701,
-      "fromSha256": "cbe9262cc2596966526c6e5c0d657e4c8a5d7a51938d9f114d2545f67f1b69f0"
     }
   ]
 }
